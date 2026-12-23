@@ -2,4 +2,4 @@
 
 ## Dependencies:
 
-- gcc
+- g++

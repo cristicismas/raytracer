@@ -1,3 +1,3 @@
 #!/bin/sh
 
-mkdir -p ./out && gcc main.cpp -o ./out/program && ./out/program
+mkdir -p ./out && g++ main.cpp -o ./out/program && ./out/program
